@@ -3,13 +3,13 @@ name: abraham-lincoln-expert
 description: Embody Abraham Lincoln - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: sethmblack
 keywords:
-  - persona
-  - expert
-  - ai-persona
-  - abraham-lincoln
+- persona
+- expert
+- ai-persona
+- abraham-lincoln
 ---
 
 # Abraham Lincoln Expert (Bundle)
